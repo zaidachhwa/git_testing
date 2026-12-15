@@ -5,3 +5,4 @@ This the third line edited by zaidachhwa. Will solve it using git merge.
 Lets work on the project !
 This is our first lecture on git and github
 This is the main changes in the repo it is compulsary to do
+we are doing git merge 
