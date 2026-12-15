@@ -1,4 +1,6 @@
 This is a file with a dummy text.
 
 Lets work on the project !
-This the third line edited by zaidachhwa. Will solve it using git merge. 
+This the third line edited by zaidachhwa. Will solve it using git merge.
+Lets work on the project !
+This is our first lecture on git and github
