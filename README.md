@@ -1,2 +1,6 @@
-This is our first lecture on git and github
-# git_testing
+# This is our first lecture on git and github
+
+## The topics we will be covering : 
+
+### git 
+### github 
