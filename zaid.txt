@@ -1,1 +1,3 @@
 This is a file with a dummy text.
+
+Second line changed 
